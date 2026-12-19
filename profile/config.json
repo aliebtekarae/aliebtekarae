@@ -1,5 +1,5 @@
 {
-  "username": "aliebtekar",
+  "username": "aliebtekarae",
   "name": "ALI",
   "role": "AI & Full-Stack Builder · Founder of Ebtekar AI",
   "location": "Iran",
@@ -42,7 +42,7 @@
   "projects": [
     {
       "name": "ebtekar-ai-newsbot",
-      "url": "https://github.com/aliebtekar/ebtekar-ai-newsbot",
+      "url": "https://github.com/aliebtekarae/ebtekar-ai-newsbot",
       "description": "AI news aggregator, semantic deduplicator, and Persian Telegram publisher.",
       "language": "Python",
       "languageColor": "#3572A5",
@@ -50,7 +50,7 @@
     },
     {
       "name": "ping-news-curator",
-      "url": "https://github.com/aliebtekar/ping-news-curator",
+      "url": "https://github.com/aliebtekarae/ping-news-curator",
       "description": "Scheduled multi-source tech news scraper with editorial scoring queue.",
       "language": "Python",
       "languageColor": "#3572A5",
@@ -58,7 +58,7 @@
     },
     {
       "name": "ebtekar-chat-suite",
-      "url": "https://github.com/aliebtekar/ebtekar-chat-suite",
+      "url": "https://github.com/aliebtekarae/ebtekar-chat-suite",
       "description": "Persian-first Glassmorphism AI web chat UI and multi-model Telegram bot.",
       "language": "JavaScript",
       "languageColor": "#F1E05A",
@@ -66,7 +66,7 @@
     },
     {
       "name": "video-downloader-ui",
-      "url": "https://github.com/aliebtekar/video-downloader-ui",
+      "url": "https://github.com/aliebtekarae/video-downloader-ui",
       "description": "Modern RTL video downloader frontend paired with an Express proxy.",
       "language": "HTML",
       "languageColor": "#E34C26",
@@ -76,8 +76,8 @@
   "links": [
     {
       "label": "GitHub",
-      "handle": "@aliebtekar",
-      "url": "https://github.com/aliebtekar",
+      "handle": "@aliebtekarae",
+      "url": "https://github.com/aliebtekarae",
       "icon": "github"
     },
     {
